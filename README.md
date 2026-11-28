@@ -1,0 +1,1 @@
+# Stronic-Technologies

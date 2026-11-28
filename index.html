@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251f">
+  <meta name="description" content="Discover everyday fashion and accessories at STRONIC MART.">
+  <title>STRONIC MART — Everyday, Elevated</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A LITTLE SOMETHING FOR EVERY DAY <span>•</span> FREE SHIPPING ON ORDERS ABOVE ₹999</div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="STRONIC MART home"><span class="logo-mark">S</span><span>STRONIC <b>MART</b></span></a>
+    <button class="mobile-menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#story">Our story</a>
+    </nav>
+    <div class="header-tools">
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"></label>
+      <button class="tool-btn" id="accountBtn" aria-label="Sign in"><span>♙</span><small>Account</small></button>
+      <button class="tool-btn cart-trigger" id="cartBtn" aria-label="Open shopping bag"><span>♧</span><small>Bag</small><i id="cartCount">0</i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> THE EVERYDAY EDIT — 2026</p>
+        <h1>Make room for<br><em>your kind of style.</em></h1>
+        <p class="hero-copy">Thoughtful essentials, fresh finds and little details that make getting dressed feel good.</p>
+        <a class="button button-dark" href="#shop">EXPLORE THE COLLECTION <span>↗</span></a>
+        <div class="hero-note"><b>01 / 03</b><span>Curated for real life</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract fashion editorial artwork">
+        <div class="visual-circle"></div><div class="visual-panel panel-back"></div><div class="visual-panel panel-front"><span>THE<br>NEW<br>MOOD</span></div>
+        <div class="visual-stamp">S / M<br><small>EST. 2026</small></div>
+        <p class="visual-caption">SIMPLE THINGS. BETTER DAYS.</p>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-top"><div><p class="eyebrow">A GOOD PLACE TO START</p><h2>Find your <em>everyday.</em></h2></div><a class="under-link" href="#shop">View everything ↗</a></div>
+      <div class="category-grid">
+        <button class="category-tile tile-women" data-category="Women"><span>01 / COLLECTION</span><strong>For her</strong><small>Explore women ↗</small></button>
+        <button class="category-tile tile-men" data-category="Men"><span>02 / COLLECTION</span><strong>For him</strong><small>Explore men ↗</small></button>
+        <button class="category-tile tile-accessories" data-category="Accessories"><span>03 / COLLECTION</span><strong>The details</strong><small>Shop accessories ↗</small></button>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-top shop-heading"><div><p class="eyebrow">THE GOOD STUFF</p><h2>Freshly <em>picked.</em></h2><p class="section-subtitle">A few favourites to get you started.</p></div>
+        <div class="shop-controls"><div class="filters" role="group" aria-label="Filter products">
+          <button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Women">Women</button><button class="filter" data-filter="Men">Men</button><button class="filter" data-filter="Accessories">Accessories</button>
+        </div><select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="no-results" id="noResults" hidden>No products found. Try another search.</p>
+    </section>
+
+    <section class="story-band" id="story"><div class="story-mark">S.</div><div><p class="eyebrow">THE STRONIC WAY</p><h2>Less noise.<br><em>More you.</em></h2></div><p>We believe the best style is the one that feels like your own. Discover easy-to-love pieces for everyday moments, wherever they take you.</p></section>
+
+    <section class="benefits">
+      <div><span>↗</span><div><b>Easy shopping</b><small>A simple, smooth experience</small></div></div>
+      <div><span>◇</span><div><b>Thoughtful picks</b><small>Everyday pieces, chosen well</small></div></div>
+      <div><span>♡</span><div><b>Here to help</b><small>Support when you need it</small></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-main"><a class="logo footer-logo" href="#home"><span class="logo-mark">S</span><span>STRONIC <b>MART</b></span></a><p>Everyday style, made simple.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="footer-bottom"><small>© <span id="year"></span> STRONIC MART. All rights reserved.</small><small>Demo storefront · Secure checkout not enabled</small></div></footer>
+
+  <div class="overlay" id="cartOverlay" aria-hidden="true"><aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="drawer-head"><div><p class="eyebrow">YOUR PICKS</p><h2 id="cartTitle">Shopping bag <span id="drawerCount">(0)</span></h2></div><button class="close-btn" data-close="cartOverlay" aria-label="Close bag">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-line"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><p class="shipping-note">Shipping and taxes calculated at checkout.</p><button class="button button-dark full" id="checkoutBtn">CONTINUE TO CHECKOUT <span>→</span></button><small class="demo-note">Demo only — no payment will be collected.</small></div></aside></div>
+
+  <div class="overlay centered" id="accountOverlay" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><button class="close-btn modal-x" data-close="accountOverlay" aria-label="Close sign in">×</button><p class="eyebrow">WELCOME TO STRONIC</p><h2 id="loginTitle">Good to see you.</h2><p class="modal-copy">Sign-in is a visual demo at the moment.</p><form id="loginForm"><label>Email address<input type="email" placeholder="you@example.com" required></label><label>Password<input type="password" placeholder="At least 6 characters" minlength="6" required></label><button class="button button-dark full" type="submit">SIGN IN <span>→</span></button></form><small class="demo-note">A real account system needs a secure backend.</small></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
